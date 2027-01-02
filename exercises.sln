@@ -5,7 +5,8 @@ VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Notes", "Notes", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 	ProjectSection(SolutionItems) = preProject
-		Notes\Notes_c++ (5).docx = Notes\Notes_c++ (5).docx
+		Notes\C++ Notes.docx = Notes\C++ Notes.docx
+		Notes\c++notes.pdf = Notes\c++notes.pdf
 	EndProjectSection
 EndProject
 Global
